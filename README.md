@@ -1,6 +1,9 @@
 # MCP Server for Google BigQuery
 
 A Model Context Protocol (MCP) server that provides tools to query Google BigQuery databases. This server enables AI assistants to interact with your BigQuery dataset containing customer, people, organization, lead, and product data.
+## Demo
+
+![Demo](demo.gif)
 
 ## 🚀 Transport Modes
 
